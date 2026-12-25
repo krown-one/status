@@ -4,16 +4,16 @@
     "url": "https://www.krown.one/",
     "icon": "https://icons.duckduckgo.com/ip3/www.krown.one.ico",
     "slug": "web",
-    "status": "down",
-    "uptime": "99.27%",
-    "uptimeDay": "93.57%",
-    "uptimeWeek": "69.74%",
-    "uptimeMonth": "87.08%",
-    "uptimeYear": "97.13%",
-    "time": 316,
-    "timeDay": 0,
-    "timeWeek": 243,
-    "timeMonth": 256,
+    "status": "up",
+    "uptime": "99.26%",
+    "uptimeDay": "80.80%",
+    "uptimeWeek": "67.98%",
+    "uptimeMonth": "86.66%",
+    "uptimeYear": "97.10%",
+    "time": 317,
+    "timeDay": 283,
+    "timeWeek": 246,
+    "timeMonth": 260,
     "timeYear": 292,
     "dailyMinutesDown": {
       "2026-08-06": 725,
@@ -70,7 +70,7 @@
       "2026-12-22": 422,
       "2026-12-23": 585,
       "2026-12-24": 113,
-      "2026-12-25": 93
+      "2026-12-25": 276
     }
   },
   {
@@ -87,7 +87,7 @@
     "time": 311,
     "timeDay": 205,
     "timeWeek": 294,
-    "timeMonth": 294,
+    "timeMonth": 295,
     "timeYear": 303,
     "dailyMinutesDown": {
       "2026-07-21": 1421,
